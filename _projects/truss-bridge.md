@@ -44,7 +44,7 @@ In the search, the combined deflection estimate is more restrictive than the tru
 
 ![Pratt, Howe and X-braced concepts]({{ '/assets/images/truss-bridge/initial-sketches.png' | relative_url }})
 
-*Three initial truss layouts. The crossing diagonals have no joint at their intersection. [All sketches and drawings were created using Microsoft PowerPoint unless otherwise noted.]*
+*Three initial truss layouts. The crossing diagonals have no joint at their intersection. [All sketches and drawings were created, mannually, using Microsoft PowerPoint unless otherwise noted.]*
 
 Three layouts were considered. For the given gravity load, the Pratt diagonals are almost entirely in tension while the Howe diagonals are almost entirely in compression. Long compression members are prone to buckling before the yielding of the steel. Stiffening is augmented, though at the cost of added weight, by the addition of an X-bracing layout, which adds a second diagonal to each panel. When both diagonals are active, and thus the truss is statically indeterminate. The member forces must be determined by compatibility in addition to equilibrium. The same section library as well as deck assumptions were used for comparison between all three layouts. The deck of the bridge passes over the trusses.    In this case, the deck sits above the trusses, assuming adequate clearance underneath the bridge.
 
