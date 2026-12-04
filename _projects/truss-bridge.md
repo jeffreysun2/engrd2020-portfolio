@@ -274,15 +274,16 @@ The two outer diagonals carry the largest tensile force, 14.756 kN. The two cent
 
 ## 6. Material and cross-section selection with stress analysis
 
-ASTM A500 Grade C steel was chosen for the truss, with E = 200 GPa and Fy = 345 MPa. Square HSS sections are convenient for the axial members because they have the same bending stiffness about both principal axes. The floor beams use rectangular HSS with the longer dimension vertical to improve bending stiffness. The section areas and moments of inertia come from public reproductions of the AISC v16 tables. These design properties already account for the A500 wall-thickness convention of 0.93 times nominal thickness. Nominal weights are converted from lb/ft to kg/m using 0.45359237/0.3048. The candidate library contains 19 sections.
+The ASTM A500 Grade C was selected as the material for the structure. The Young's Modulus (E) of the material is 200 GPa, and the Yield Stress (Fy) is 345 MPa. Square HSS sections have the same flexural stiffness about each of the two principal axes and are thus convenient to use for members in axial compression. Rectangular HSS are used for the floor beams with the larger dimension vertical in order to increase the bending stiffness. The section areas and moments of inertia are taken from public reproduction of the tables in the AISC v16. The A500 wall-thickness convention of 0.93 times nominal thickness is already included in the design properties. The conversion factor 0.45359237/0.3048 is used to convert nominal weights (lb/ft to kg/m). Number of sections in the candidate library = 19.
+
 
 ![Selected HSS cross-sections]({{ '/assets/images/truss-bridge/section-details.png' | relative_url }})
 
-*Nominal HSS dimensions and wall thicknesses; schematic sections are not used to derive the tabulated properties.*
+*HSS dimensions and wall thicknesses.*
 
 ### Axial strength and buckling
 
-The standard section table supplies the design area A and the principal moments of inertia I<sub>x</sub> and I<sub>y</sub>. The following equations are applied to each longitudinal member:
+The standard section table provides the design area A and the principal moments of inertia I<sub>x</sub> and I<sub>y</sub>. The following equations are used to each longitudinal member:
 
 <p style="text-align:center;"><strong>σ<sub>i</sub> = N<sub>i</sub>/A<sub>i</sub>; &nbsp; I<sub>min</sub> = min(I<sub>x</sub>, I<sub>y</sub>); &nbsp; r<sub>min</sub> = √(I<sub>min</sub>/A)</strong></p>
 <p style="text-align:center;"><strong>P<sub>y</sub> = F<sub>y</sub>A; &nbsp; FS<sub>tension</sub> = P<sub>y</sub>/|N|</strong></p>
@@ -295,9 +296,9 @@ The effective length factor K = 1 assumes pin-ended members with adequate restra
 
 For diagonal M03, A = 392.257 mm² and N = 14.756 kN, so σ = 14,755.58/392.257 = 37.62 MPa and FS = 345/37.62 = 9.171. This member is in tension under the specified load.
 
-The section search screens the HSS wall width-to-thickness ratio against 1.40√(E/F<sub>y</sub>), the compression slenderness KL/r against 200, and all longitudinal member length-to-radius ratios against 300. For the wall screen, the approximate flat width is b = max(H, B<sub>HSS</sub>) − 3t<sub>design</sub>; the tested ratio is b/t<sub>design</sub> ≤ 1.40√(E/F<sub>y</sub>). Here H and B<sub>HSS</sub> are the outside section dimensions. These are simplified member-level checks; connection failure and net-section fracture are not included.
+The section search checks the HSS wall width-to-thickness ratio less than or equal to 1.40√(E/F<sub>y</sub>) and the compression slenderness KL/r less than or equal to 200, and all the longitudinal member length-to-radius ratios less than or equal to 300. The approximate flat width of the wall screen is b = max(H, B<sub>HSS</sub>) − 3t<sub>design</sub>; The ratio to be tested is b/t<sub>design</sub> ≤ 1.40√(E/F<sub>y</sub>). In this case H and B<sub>HSS</sub> are the outside section dimensions. These are simplified member-level checks; connection failure and net-section fracture are not included.
 
-The critical members are M05 and M08, the central top chords. For M05, the selected HSS 2×2×1/8 has A = 541.93 mm² and Imin = 202,288 mm⁴. The compression force is 16.370 kN, giving a stress of 30.206 MPa. With L = 3.000 m, Fe = 81.868 MPa and Fcr = 71.798 MPa. The nominal compression capacity is 38.910 kN, so FS = 38.910/16.370 = **2.377**. Buckling, rather than yielding, controls the design.
+M05 and M08 are the critical members of the central top chords. For M05, the chosen HSS 2x2x1/8 possesses an area A of 541.93 mm2 and an area moment of inertia Imin of 202,288 mm4. The force of compression was found to be 16.370 kN, and the compressive stress is found to be 30.206 MPa. With L = 3.000 m, Fe = 81.868 MPa and Fcr = 71.798 MPa. The nominal compression capacity is 38.910 kN and hence FS = 38.910/16.370 =**2.377**. Buckling controls the design instead of yielding.
 
 ### Floor beam and deck bending
 
