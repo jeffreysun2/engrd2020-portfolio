@@ -4,7 +4,6 @@ title: Home
 ---
 
 ## About me
-
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+Biological Engineering and Computer Science student experienced in Python data pipelines, quantitative
+modeling, sensitivity analysis, and optimization; interested in applying computational methods to drug discovery
+and healthcare.
