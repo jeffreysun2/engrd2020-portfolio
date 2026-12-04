@@ -44,7 +44,7 @@ In the search, the combined deflection estimate is more restrictive than the tru
 
 ![Pratt, Howe and X-braced concepts]({{ '/assets/images/truss-bridge/initial-sketches.png' | relative_url }})
 
-*Three initial truss layouts. The crossing diagonals have no joint at their intersection.*
+*Three initial truss layouts. The crossing diagonals have no joint at their intersection. [All sketches and drawings were created using Microsoft PowerPoint unless otherwise noted.]*
 
 Three layouts were considered. For the given gravity load, the Pratt diagonals are almost entirely in tension while the Howe diagonals are almost entirely in compression. Long compression members are prone to buckling before the yielding of the steel. Stiffening is augmented, though at the cost of added weight, by the addition of an X-bracing layout, which adds a second diagonal to each panel. When both diagonals are active, and thus the truss is statically indeterminate. The member forces must be determined by compatibility in addition to equilibrium. The same section library as well as deck assumptions were used for comparison between all three layouts. The deck of the bridge passes over the trusses.    In this case, the deck sits above the trusses, assuming adequate clearance underneath the bridge.
 
@@ -292,11 +292,11 @@ The standard section table provides the design area A and the principal moments 
 <p style="text-align:center;"><strong>F<sub>cr</sub> = 0.877F<sub>e</sub> &nbsp; otherwise</strong></p>
 <p style="text-align:center;"><strong>P<sub>n</sub> = F<sub>cr</sub>A; &nbsp; FS<sub>compression</sub> = P<sub>n</sub>/|N|</strong></p>
 
-The effective length factor K = 1 assumes pin-ended members with adequate restraint at the panel points. Out-of-plane restraint is not independently verified.
+The effective length factor K = 1 assumes pin-ended members with adequate restraint at the panel points. 
 
 For diagonal M03, A = 392.257 mm² and N = 14.756 kN, so σ = 14,755.58/392.257 = 37.62 MPa and FS = 345/37.62 = 9.171. This member is in tension under the specified load.
 
-The section search checks the HSS wall width-to-thickness ratio less than or equal to 1.40√(E/F<sub>y</sub>) and the compression slenderness KL/r less than or equal to 200, and all the longitudinal member length-to-radius ratios less than or equal to 300. The approximate flat width of the wall screen is b = max(H, B<sub>HSS</sub>) − 3t<sub>design</sub>; The ratio to be tested is b/t<sub>design</sub> ≤ 1.40√(E/F<sub>y</sub>). In this case H and B<sub>HSS</sub> are the outside section dimensions. These are simplified member-level checks; connection failure and net-section fracture are not included.
+The section search checks the HSS wall width-to-thickness ratio less than or equal to 1.40√(E/F<sub>y</sub>) and the compression slenderness KL/r less than or equal to 200, and all the longitudinal member length-to-radius ratios less than or equal to 300. The approximate flat width of the wall screen is b = max(H, B<sub>HSS</sub>) − 3t<sub>design</sub>; The ratio to be tested is b/t<sub>design</sub> ≤ 1.40√(E/F<sub>y</sub>). In this case H and B<sub>HSS</sub> are the outside section dimensions.
 
 M05 and M08 are the critical members of the central top chords. For M05, the chosen HSS 2x2x1/8 possesses an area A of 541.93 mm2 and an area moment of inertia Imin of 202,288 mm4. The force of compression was found to be 16.370 kN, and the compressive stress is found to be 30.206 MPa. With L = 3.000 m, Fe = 81.868 MPa and Fcr = 71.798 MPa. The nominal compression capacity is 38.910 kN and hence FS = 38.910/16.370 =**2.377**. Buckling controls the design instead of yielding.
 
@@ -310,11 +310,11 @@ For a floor beam at station j with span B, the line load includes pedestrian pre
 <p style="text-align:center;"><strong>A<sub>web</sub> ≈ 2t<sub>design</sub>(H − 2t<sub>design</sub>); &nbsp; c = H/2</strong></p>
 <p style="text-align:center;"><strong>FS<sub>beam</sub> = min(F<sub>y</sub>/|σ<sub>b</sub>|, 0.6F<sub>y</sub>/|τ<sub>b</sub>|)</strong></p>
 
-H is the outside depth of the rectangular HSS. For an interior beam, w = (1.250 + 0.24525) × 3 + 7.0688 × 9.81/1000 = 4.5551 kN/m.
+H is the outer depth of the rectangular HSS. For the interior beam the value of w is calculated as w = (1.250+ 0.24525) x 3 + 7.0688 x 9.81 /1000 = 4.5551 kN/m.
 
-The interior floor beam is treated as a simply supported beam with a 2 m span and a uniform load of 4.555 kN/m, including pedestrian load, timber and beam weight. From Mmax = wL²/8 and Vmax = wL/2, the maximum moment and shear are 2.278 kN·m and 4.555 kN. The bending stress is 104.894 MPa, and the approximate web shear stress is 8.060 MPa. The minimum nominal strength ratio is 3.289.
+The interior floor beam is assumed to span 2 m and is simply supported with the acting load (including the pedestrian load and the weight of the timber and beam) of 4.555 kN/m throughout. From Mmax=wL²/8 and Vmax=wL/2 we have Mmax=2.278kN·m and Vmax=4.555kN. The value of the bending stress is 104.894 MPa, and the value of the approximate web shear stress is 8.060 MPa. Min. nom. strength ratio = 3.289.
 
-For a deck strip of width b<sub>d</sub> = 1 m and span a, the corresponding equations are
+The corresponding equations for a deck strip of width b<sub>d</sub> = 1 m and span a are
 
 <p style="text-align:center;"><strong>w<sub>d</sub> = (p + ρ<sub>d</sub>gt<sub>d</sub>)b<sub>d</sub></strong></p>
 <p style="text-align:center;"><strong>I<sub>d</sub> = b<sub>d</sub>t<sub>d</sub>³/12; &nbsp; S<sub>d</sub> = b<sub>d</sub>t<sub>d</sub>²/6</strong></p>
@@ -322,12 +322,12 @@ For a deck strip of width b<sub>d</sub> = 1 m and span a, the corresponding equa
 <p style="text-align:center;"><strong>FS<sub>deck</sub> = min(f<sub>b</sub>/|σ<sub>d</sub>|, f<sub>v</sub>/|τ<sub>d</sub>|)</strong></p>
 
 
-
-The timber deck is represented by a 1 m wide, 50 mm thick strip spanning 3 m between floor beams. The C24 reference values are E = 11 GPa, bending strength = 24 MPa and shear strength = 4 MPa. A density of 500 kg/m³ is assumed. The bending and shear stresses are 4.037 MPa and 0.067 MPa, giving a minimum nominal strength ratio of 5.945. Both beam and deck calculations are simplified bending and shear checks.
+A strip of timber deck, 1 m wide and 50 mm thick, spanning 3 m between floor beams is considered. Reference values for C24 are E = 11 GPa, bending strength = 24 MPa and shear strength = 4 MPa. We assume a value of density of 500 kg/m³. The bending and shear stresses are 4.037 MPa and 0.067 MPa. The minimum nominal strength ratio is 5.945. Both beams and decks can be considered as a simple flexural and shear check.
 
 ## 7. Vertical deflection calculation
 
-Each real axial force produces an extension or shortening ΔL<sub>i</sub> = N<sub>i</sub>L<sub>i</sub>/(EA<sub>i</sub>). To find vertical displacement at joint j, remove the actual loads and apply a downward unit force there. The virtual force ratio n<sub>ij</sub> is the resulting member force divided by the applied unit force. The unit-load equation is
+Every real axial force produces an extension or shortening ΔL<sub>i</sub> = N<sub>i</sub>L<sub>i</sub>/(EA<sub>i</sub>). In order to find vertical displacement at joint j, remove all the actual loads and apply downward a unit force at j.  The virtual force ratio n<sub>ij</sub> is defined as the resulting member force divided by the applied unit force. The unit-load equation is
+
 
 <p style="text-align:center;"><strong>δ<sub>j</sub> = Σ<sub>i</sub> n<sub>ij</sub>ΔL<sub>i</sub> = Σ<sub>i</sub> N<sub>i</sub>n<sub>ij</sub>L<sub>i</sub>/(EA<sub>i</sub>)</strong></p>
 
@@ -364,9 +364,9 @@ The table below gives all 17 terms. A positive sum denotes downward displacement
 
 ![Vertical nodal deflections]({{ '/assets/images/truss-bridge/deflection.png' | relative_url }})
 
-*Vertical displacement of the top and bottom joints.*
+*Vertical displacement of the top and bottom joints. [All plots were generated using Python.]*
 
-The maximum downward displacement of the truss is 4.802 mm at T2. The independent stiffness calculation agrees within numerical roundoff. For the simply supported floor beams and deck strips, the maximum bending deflection under uniform load is
+The maximum displacement of the truss in the downwards direction is found to be 4.802 mm at T2. The results of the independent stiffness calculation agree up to numerical roundoff. The maximum bending deflection for the simply supported floor beams and deck strips under uniform load is
 
 <p style="text-align:center;"><strong>δ<sub>beam</sub> = 5w<sub>b</sub>B⁴/(384E<sub>steel</sub>I<sub>b</sub>)</strong></p>
 <p style="text-align:center;"><strong>δ<sub>deck</sub> = 5w<sub>d</sub>a⁴/(384E<sub>deck</sub>I<sub>d</sub>)</strong></p>
@@ -383,8 +383,7 @@ For member group k, q<sub>k</sub> is the quantity in the entire bridge, λ<sub>k
 <p style="text-align:center;"><strong>M<sub>total</sub> = M<sub>steel</sub> + M<sub>deck</sub>; &nbsp; W<sub>total</sub> = gM<sub>total</sub></strong></p>
 
 
-
-The bridge mass is calculated from the nominal mass per meter, length and quantity of each selected HSS. The schedule includes both longitudinal trusses, the floor beams, bottom ties and transverse bracing. The bracing is included in the dead load, but its lateral strength is outside the planar calculation.
+The mass of the bridge is computed by multiplying the nominal mass of the selected HSS per meter by the length and the quantity of each. Also in the schedule are the two longitudinal trusses as well as the floor beams, bottom ties, and transverse bracing. The bracing is counted in the dead load, but it is out of the plane calculation for lateral strength.
 
 | Member group | Standard HSS (in) | Width × depth × wall (mm) | Qty | Length (m) | λ (kg/m) | Mass (kg) | A (mm²) | Imin (mm⁴) |
 |---|---|---|---|---|---|---|---|---|
@@ -399,22 +398,22 @@ The bridge mass is calculated from the nominal mass per meter, length and quanti
 
 For example, the eight top-chord members weigh 8 × 3.000 × 4.5389 = 108.934 kg. Applying the same calculation to every steel member gives a subtotal of 853.723 kg. The deck weighs 12 × 2 × 0.050 × 500 = 600.000 kg. The total modeled mass is **1,453.723 kg**, corresponding to a dead load of **14.261026 kN** at g = 9.81 m/s². This agrees with Section 4: 2ΣD<sub>j</sub> = 2 × 7.130513 = 14.261026 kN.
 
-The transverse ties and braces use HSS 2×2×1/8. There are two plan diagonals per panel at both the top and bottom levels, plus two cross-frame diagonals at each station. The plan diagonal length is √(3² + 2²) = 3.606 m and the cross-frame diagonal length is √(2² + 2²) = 2.828 m. Crossings are not additional joints. Individual lengths, masses and endpoints are listed in the [auxiliary-member schedule]({{ '/assets/files/truss-bridge/auxiliary-members.csv' | relative_url }}). Their lateral strength and restraint stiffness have not been checked.
+The transverse ties and braces use HSS 2×2×1/8. There are two plan diagonals per panel at both the top and bottom levels, plus two cross-frame diagonals at each station. The plan diagonal length is √(3² + 2²) = 3.606 m and the cross-frame diagonal length is √(2² + 2²) = 2.828 m. Crossings are not additional joints. Individual lengths, masses and endpoints are listed in the [auxiliary-member schedule]({{ '/assets/files/truss-bridge/auxiliary-members.csv' | relative_url }}).
 
 ## 9. Comparison of design iterations
 
-The initial design uses a uniform, relatively heavy primary section. The subsequent trials vary the truss type, number of panels (4, 6 or 8), depth (2, 2.5 or 3 m), deck thickness (40, 50 or 60 mm) and HSS sizes. The auxiliary bracing sizes are held fixed. Both diagonals in each X-braced panel use the same section. Starting from a feasible heavy section combination, the search tests lighter sections one group at a time. The dead loads, forces and deflections are recalculated after each change. A minimum factor of safety of 2.2 is used during screening to leave a margin above the required 2.0. Candidates without a feasible starting combination are skipped, so this is a discrete local search rather than an exhaustive optimization.
+In the first design, the main section is uniform and fairly heavy. In the following trials the truss type is varied, along with the number of panels (4, 6 or 8), the depth (2, 2.5 or 3 m), the thickness of the deck (40, 50 or 60 mm) as well as the HSS sizes. The sizes of the auxiliary braces are assumed to be fixed. The same section is used for both diagonals in the X-braced panels. Starting with a heavy group of sections that is feasible, the search tests less heavy sections one group at a time. Every change is followed by recalculation of the dead loads, forces and deflections. A minimum factor of safety (FS) of 2.2 is used for screening purposes in order to provide a margin over the required FS of 2.0. Candidates which do not have a feasible start combination are ignored. Hence, this is a discrete local search, not an exhaustive optimization.
 
 For each trial, the acceptance conditions are
 
 <p style="text-align:center;"><strong>FS<sub>min, checked</sub> = min(FS<sub>truss,i</sub>, FS<sub>beam,j</sub>, FS<sub>deck</sub>) ≥ 2.2</strong></p>
 <p style="text-align:center;"><strong>δ<sub>bound</sub> ≤ 25 mm; &nbsp; M<sub>trial</sub> &lt; M<sub>current</sub></strong></p>
 
-The wall and member slenderness screens must also pass. Every section change triggers a new mass, joint load, member force and displacement calculation. The 2.2 screening threshold is an assumed design margin, rather than a separate course requirement.
+Wall and member slenderness screens shall also be passed. The calculation of the mass of each section, the joint load, and the member force and displacement is recomputed at the change of every section. The 2.2 screening threshold is assumed to be a design margin and is not an additional course requirement.
 
 ![Mass comparison by truss type]({{ '/assets/images/truss-bridge/design-iterations.png' | relative_url }})
 
-*Lowest-mass feasible candidate found for each truss type.*
+*Lowest-mass feasible candidate found for each truss type. [Histograms were generated using Python.]*
 
 | Candidate | Panels | Depth (m) | Deck (mm) | Mass (kg) | Min. checked FS | Deflection (mm) |
 |---|---|---|---|---|---|---|
@@ -453,20 +452,19 @@ The mass reduction relative to the baseline is
 <p style="text-align:center;"><strong>η = 100(3047.01 − 1453.72)/3047.01 = 52.29%</strong></p>
 
 
-
-The four-panel Pratt design is 52.29% lighter than the initial baseline. With fewer panels, fewer verticals and braces are needed, although a thicker deck is required to span the longer distance between floor beams. The X-braced alternatives are stiffer than the selected design in some comparisons, but the extra diagonal members increase the total mass. The four-panel Pratt is the lightest feasible candidate found in this search.
+The final four-panel Pratt design was found to be 52.29% lighter than that of the first-order baseline. A reduced number of panels requires fewer verticals and braces, but necessitates a thicker deck in order to span the increased distance from floor beam to floor beam. The selected design has the lowest mass among all the designs being considered. The X-braced alternatives are stiffer than the selected design in some cases, but the additional diagonal members increase the total mass.  This is the lightest feasible Pratt candidate found in this search.
 
 ## 10. Final design drawing and engineering recommendations
 
 ![Final side elevation with dimensions, individual member IDs, material section sizes and pin/roller supports.]({{ '/assets/images/truss-bridge/final-elevation.png' | relative_url }})
 
-*Final side elevation with dimensions, individual member IDs, material section sizes and pin/roller supports.*
+*Final design: longitudinal side elevation (one of the two identical trusses) with dimensions, individual member IDs, material section sizes and pin/roller supports.*
 
-The four-panel Pratt truss was selected because it had the lowest weight among the designs considered while meeting the specified strength and deflection limits in the planar model. The central top chords govern the safety factor, while deck bending accounts for most of the estimated vertical displacement.
+The four-panel Pratt truss had the lowest weight among the designs considered while satisfying the prescribed strength and deflection requirements in the planar model. The central part of the top chord is governing for the safety factor. The deck bending is responsible for the most part of estimated vertical displacement.
 
-The six-panel Pratt is a reasonable alternative if more stiffness is desired: it weighs 1,502.58 kg, only 48.86 kg more, and reduces the combined deflection estimate from 22.867 to 15.331 mm. The four-panel design leaves just 2.133 mm of deflection margin (25 − 22.867). Its checked safety-factor margin is 2.377 − 2.0 = 0.377.
+More stiffness is achieved by the six-panel Pratt, which is still reasonable: it weighs 1,502.58 kg, only 48.86 kg more, and it reduces the total of the deflection estimates from 22.867 down to 15.331 mm. The four-panel design results in a deflection margin of only 2.133 mm (25 − 22.867). The checked safety-factor margin is 2.377 - 2.0 = 0.377.
 
-The results apply to the symmetric gravity-load case. Lateral stability, connections, finished clear width, guardrails and other construction details would require further work before the design could be used for a real bridge.
+The results are applicable in the case of symmetric gravitational load. Work would need to be done on lateral stability, connections, the finished clear width, guardrails and other construction details before this design could be used for an actual bridge.
 
 ### References and calculation files
 
