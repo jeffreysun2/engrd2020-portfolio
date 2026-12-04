@@ -11,47 +11,38 @@ permalink: /cv/
 ---
 
 ## Objective
-One or two sentences: what you are studying, and what you are looking for next.
+Biological Engineering and Computer Science student experienced in Python data pipelines, quantitative
+modeling, sensitivity analysis, and optimization; interested in applying computational methods to drug discovery
+and healthcare.
 
 ---
 
 ## Education
 - **Cornell University**  
-  *Bachelor of Science in Mechanical and Aerospace Engineering*  
-  Graduation: Month, Year
+  *Bachelor of Science in Computer Science and Biological Engineering*  
+  Graduation: May, 2029
 
 ---
 
 ## Skills
-- **Software:** Autodesk Fusion 360, SolidWorks, ANSYS  
-- **Programming:** Python, MATLAB  
-- **Tools:** 3D Printing, Laser Cutting  
-
----
-
-## Projects
-- **Project title**:  
-  *One line about what it was*  
-  - What you did  
-  - What came of it  
+- **Programming:** Python, Java, C, OCaml
+- **Tools:** Git, GPU computing, Unreal Engine 5, LaTeX
 
 ---
 
 ## Work Experience
-- **Company name, Intern**  
-  Month, Year to Month, Year  
-  - What you worked on  
-  - What came of it  
-
----
-
-## Achievements & Certifications
-- Certification, issuing organization, year  
+- **NASA Ames Research Center, Research Intern**  
+  May, 2026 to Aug, 2026 
+  - Developed Python data-processing workflows to integrate real-world BurnMD wildfire records, including missing and incomplete observations, with a computational simulation framework.
+  - Automated multi-fire scenario comparisons and sensitivity analyses to evaluate effects of model parameters and aerial-suppression strategies on burned acreage. 
+  - Built, tested, and debugged Python workflows spanning data ingestion, simulation, experiment automation, and quantitative analysis; presented findings in a technical poster and oral presentation.
 
 ---
 
 ## Extracurricular Activities
-- Member of a club or project team  
+- Undergraduate Research Assistant, Lab for Intelligent Systems and Controls, Cornell University
+  - Develop an Unreal Engine 5 simulation of an approximately 80-mg flying RoboBee with virtual vision, optical-flow, and motion sensors to support autonomous-navigation research.
+  - Model sensor observations, flight environments, and vehicle behavior; collaborate with Cornell and Harvard researchers on sensing, perception, and navigation. 
 
 ---
 
