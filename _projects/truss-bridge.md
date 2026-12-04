@@ -11,31 +11,34 @@ permalink: /projects/truss-bridge/
 
 ## 1. Executive summary and design objectives
 
-The bridge consists of two identical four-panel Pratt trusses, spaced 2 m apart, with a timber deck resting above the top chords. Each truss spans 12 m and is 2 m deep. Of the designs compared, this layout had the lowest modeled mass: **1,453.72 kg**. Its lowest calculated factor of safety is **2.377**, and the estimated maximum combined vertical deflection is **22.867 mm**.
+The bridge is composed of two identical four-panel Pratt trusses placed at the same level and 2 m apart. A timber deck is supported on top of the top chords. The span of each truss is 12 m and the depth is 2 m. Comparing all the designs shown above, this is the design with the lowest modeled mass, 1,453.72 kg. The lowest value for the calculated factor of safety is **2.377** whereas the estimated maximum value for the combination of the vertical deflections is **22.867 mm**.
 
-The design objective is to minimize the weight of the bridge without exceeding the stress and deflection limits. Standard hollow structural sections (HSS) are used throughout. The main calculations treat each side as a planar pin-jointed truss; the weight of the deck and transverse steelwork is included in the joint loads.
+The main goal in the design of a bridge is to minimize its weight while satisfying the constraints on stress and deflection. Standard HSS is used throughout. In the main calculations, each side is assumed to be a planar pin-jointed truss. The weight of the deck and transverse steelwork is covered in the joint loads.
 
-| Requirement | Specified | Design result |
+The following is a summary of design requirements and results.
+
+| Design Parameter | Specification  | Design result |
 |---|---|---|
-| Span | 12 m | 12 m |
-| Depth | 2–3 m | 2.0 m |
-| Width | 2 m | 2 m nominal deck and truss spacing |
-| Pedestrian load | 30 kN total | 30 kN; 15 kN per side |
-| Minimum safety factor | 2.0 | 2.377 for checked components |
-| Vertical deflection | 25 mm | 4.802 mm truss; 22.867 mm estimated deck bound |
-| Supports | Pin and roller | B0 pin, B4 roller |
-| Configuration | Planar, pin-jointed | Two identical straight-member planar trusses |
+| Bridge span | 12 m | 12 m |
+| Truss height | 2.0–3.0 m | 2.0 m |
+| Bridge width | 2.0 m | 2.0 m nominal deck and truss spacing |
+| Max. vertical load | 30 kN | 30 kN; 15 kN per side |
+| Min. factor of safety | 2.0 | 2.377 for checked components |
+| Max allowable vertical deflection | 25 mm | 4.802 mm truss; 22.867 mm estimated deck bound |
+| Support conditions | Pin and roller | B0 pin, B4 roller |
+| Structural configuration | Planar, pin-jointed | Two identical straight-member planar trusses |
 | Rigidity | Rigid | In-plane matrix full rank |
 | Self-weight | Included | 14.261 kN modeled dead load |
 | Symmetry | About bridge centerline | Identical trusses and symmetric loading |
 
-Let n be the number of panels, h the truss depth, s the selected standard HSS sizes, and t<sub>d</sub> the deck thickness. The design problem is
+Let n be the number of panels, h the truss depth, s the selected standard HSS sizes, and t<sub>d</sub> the deck thickness. The design problem is formulated as
 
 <p style="text-align:center;"><strong>min M<sub>total</sub>(topology, n, h, s, t<sub>d</sub>)</strong></p>
 <p style="text-align:center;"><strong>FS<sub>min, checked</sub> ≥ 2.0; &nbsp; δ<sub>max</sub> ≤ 25 mm</strong></p>
 <p style="text-align:center;"><strong>L = 12 m; &nbsp; B = 2 m; &nbsp; 2 ≤ h ≤ 3 m</strong></p>
 
-The search uses the combined deflection estimate, which is more restrictive than the truss displacement alone. The auxiliary bracing sizes are fixed; their lateral strength is not included in the checked safety factor.
+In the search, the combined deflection estimate is more restrictive than the truss displacement alone. The sizes of the auxiliary bracing are predetermined; no lateral strength is considered in the check of the safety factor.
+
 
 ## 2. Initial sketches and proposed truss geometry
 
@@ -43,20 +46,23 @@ The search uses the combined deflection estimate, which is more restrictive than
 
 *Three initial truss layouts. The crossing diagonals have no joint at their intersection.*
 
-Three layouts were considered. Under the specified gravity load, the Pratt diagonals are mainly in tension, whereas the Howe diagonals are mainly in compression. This matters because long compression members can buckle before the steel yields. The X-braced layout adds a second diagonal in each panel, increasing stiffness but also adding weight. It is statically indeterminate when both diagonals are active, so the member forces must be found using compatibility as well as equilibrium. All three layouts were compared using the same section library and deck assumptions. The deck sits above the trusses, assuming adequate clearance underneath the bridge.
+Three layouts were considered. For the given gravity load, the Pratt diagonals are almost entirely in tension while the Howe diagonals are almost entirely in compression. Long compression members are prone to buckling before the yielding of the steel. Stiffening is augmented, though at the cost of added weight, by the addition of an X-bracing layout, which adds a second diagonal to each panel. When both diagonals are active, and thus the truss is statically indeterminate. The member forces must be determined by compatibility in addition to equilibrium. The same section library as well as deck assumptions were used for comparison between all three layouts. The deck of the bridge passes over the trusses.    In this case, the deck sits above the trusses, assuming adequate clearance underneath the bridge.
 
-For n panels, j = 2(n + 1) joints. Pratt and Howe layouts have m = 4n + 1 members, whereas the X-braced layout has m = 5n + 1 if there is no joint at a diagonal crossing. With r = 3 support reactions, the determinacy count is
+
+For n panels, there are j = 2(n + 1) joints. The number of members $m$ in Pratt and Howe layouts is $m = 4n+1$, and in the X-braced layout $m = 5n+1$ if no joint is present in the crossing of diagonals. With r = 3 support reactions, determinacy count is
 
 <p style="text-align:center;"><strong>d = m + r − 2j</strong></p>
 <p style="text-align:center;"><strong>d<sub>Pratt/Howe</sub> = 0; &nbsp; d<sub>X</sub> = n</strong></p>
 
-The count alone does not establish rigidity; the equilibrium matrix must also have full row rank.
+The count by itself is not sufficient proof of rigidity; the equilibrium matrix also has to be of full row rank.
 
 ## 3. Dimensioned engineering drawing
 
+The following is the overall bridge layout (not to scale), showing two longitudinal Pratt trusses connected by transverse framing. 
+
 ![Overall bridge layout showing the two longitudinal Pratt trusses and viewing directions for the side elevation and transverse section.]({{ '/assets/images/truss-bridge/overall-layout.png' | relative_url }})
 
-*Overall layout (not to scale). View A looks across the bridge width at one longitudinal truss; View B looks along the span at a transverse frame. The two drawings below show these perpendicular views.*
+*View A looks across the bridge width at one longitudinal truss; View B looks along the span at a transverse frame. The two drawings below show these perpendicular views.*
 
 ![Dimensioned side elevation of the selected Pratt truss with joint and member IDs, span, height, panel lengths, HSS sizes, and support conditions.]({{ '/assets/images/truss-bridge/final-elevation.png' | relative_url }})
 
@@ -67,28 +73,29 @@ For a span L divided into n equal panels, the geometry is
 <p style="text-align:center;"><strong>a = L/n; &nbsp; L<sub>chord</sub> = a; &nbsp; L<sub>vertical</sub> = h</strong></p>
 <p style="text-align:center;"><strong>L<sub>diagonal</sub> = √(a² + h²); &nbsp; θ = arctan(h/a)</strong></p>
 
-The diagonal angle for the selected design is arctan(2/3) = 33.69°.
 
-The span is divided into four equal panels, each 12/4 = 3.000 m long. The vertical members are 2.000 m long, and the diagonal length is √(3² + 2²) = 3.606 m. There are 10 joints, 17 members and three reaction components in each truss. Thus m + r = 17 + 3 = 20 = 2j. The joint equilibrium matrix Q has rank 20, confirming that the truss is statically determinate and stable in its plane. The dimensions are measured between joint centerlines, rather than actual fabrication cut lengths.
+The diagonal angle of the chosen design turns out to be arctan(2/3) = 33.69°.
+
+The span is subdivided into four equal panels of 12/4 = 3.000 m length. The vertical members are 2.000 m long. The length of the diagonal is √ (3^2 + 2^2) = 3.606 m. The total number of joints is 10, members is 17, and reaction components is 3. Hence m + r = 17 + 3 = 20 = 2j. From the fact that rank(Q)=20 we conclude that the truss is in a state of static determinacy and is stable in its plane. The dimensions are measured between joint centerlines, rather than actual fabrication cut lengths.
 
 | Member group | Quantity per truss | Centerline length (m) | Nominal HSS (in) | Outside dimensions (mm) | Nominal wall (mm) |
 |---|---:|---:|---|---|---:|
-| Top chord | 4 | 3.000 | HSS 2×2×1/8 | 50.80 × 50.80 | 3.175 |
-| Bottom chord | 4 | 3.000 | HSS 1-1/2×1-1/2×1/8 | 38.10 × 38.10 | 3.175 |
-| Vertical | 5 | 2.000 | HSS 1-1/2×1-1/2×1/8 | 38.10 × 38.10 | 3.175 |
-| Diagonal | 4 | 3.606 | HSS 1-1/2×1-1/2×1/8 | 38.10 × 38.10 | 3.175 |
+| Top chord | 4 | 3.000 | 2×2×1/8 | 50.80 × 50.80 | 3.175 |
+| Bottom chord | 4 | 3.000 | 1-1/2×1-1/2×1/8 | 38.10 × 38.10 | 3.175 |
+| Vertical | 5 | 2.000 | 1-1/2×1-1/2×1/8 | 38.10 × 38.10 | 3.175 |
+| Diagonal | 4 | 3.606 | 1-1/2×1-1/2×1/8 | 38.10 × 38.10 | 3.175 |
 
 Both sides use the same member schedule. The transverse beams and bracing span the nominal 2 m bridge width; their quantities and lengths are listed in Section 8.
 
 ![Typical transverse section showing the timber deck, floor beam, two trusses, bottom tie and cross-frame bracing.]({{ '/assets/images/truss-bridge/cross-section.png' | relative_url }})
 
-*Typical cross-section at a panel station. The deck is above the trusses, with the cross-frame braces below the walking surface. Member sizes are exaggerated for clarity.*
+*Typical cross-section at a panel station. The deck is above the trusses, with the cross-frame braces below the walking surface. Member sizes are exaggerated for clarity. Longitudinal plan bracing is not shown.*
 
 ## 4. Free-body diagrams and load transfer
 
 ### 4.1 Uniform pedestrian load and load transfer
 
-The 30 kN pedestrian load acts continuously over the entire deck. The timber deck spans between transverse floor beams at the panel stations. Under the assumed simply supported and symmetric load-transfer model, the beam end reactions become joint loads on the two longitudinal trusses.
+The total pedestrian load of 30 kN acts continuously over the full length of the deck. The timber deck is supported by transverse floor beams at the panel stations. Assuming that the load is transferred through simple supports and in a symmetric manner, the reactions of the beam end are considered as the joint loads of the two longitudinal trusses.
 
 
 <p style="text-align:center;"><strong>p = P<sub>total</sub>/(LB) = 30/(12 × 2) = 1.25 kN/m²</strong></p>
@@ -98,7 +105,7 @@ The 30 kN pedestrian load acts continuously over the entire deck. The timber dec
 
 *The applied uniform pedestrian load and its equivalent joint loads. Dead load is added separately below.*
 
-Let ℓ<sub>j</sub> be the tributary length of station j: a/2 at the ends and a at the interior stations. The pedestrian load transferred to each truss is
+Let ℓ<sub>j</sub> be the tributary length of station j (a/2 at the ends and a at the interior stations). The pedestrian load transferred to each truss is
 
 
 <p style="text-align:center;"><strong>P<sub>j</sub> = p(B/2)ℓ<sub>j</sub></strong></p>
@@ -106,11 +113,12 @@ Let ℓ<sub>j</sub> be the tributary length of station j: a/2 at the ends and a 
 <p style="text-align:center;"><strong>P<sub>interior</sub> = 1.25 × 1 × 3 = 3.750 kN</strong></p>
 <p style="text-align:center;"><strong>Σ P<sub>j</sub> = 2(1.875) + 3(3.750) = 15.000 kN per side</strong></p>
 
-The loads reach the truss at its joints. Applying uniform pressure directly along the upper chord would introduce bending and would no longer represent the ideal pin-jointed model.
 
-### 4.2 Structural self-weight
+Loads are applied at the joints of the truss. If uniform pressure were applied directly to the upper chord, it would induce bending, and thus would not conform to the idealized pin-jointed model.
 
-For a steel member i of length L<sub>i</sub>, the nominal mass per metre λ<sub>i</sub> comes from the selected HSS table. Its mass and weight are
+### 4.2 Structural self-weight (dead load)
+
+For a steel member i of length L<sub>i</sub>, the nominal mass per meter λ<sub>i</sub> comes from the selected HSS table. Its mass and weight are
 
 
 <p style="text-align:center;"><strong>m<sub>i</sub> = λ<sub>i</sub>L<sub>i</sub>; &nbsp; W<sub>i</sub> = m<sub>i</sub>g</strong></p>
@@ -118,7 +126,7 @@ For a steel member i of length L<sub>i</sub>, the nominal mass per metre λ<sub>
 <p style="text-align:center;"><strong>D<sub>j,deck</sub> = ρ<sub>d</sub>gt<sub>d</sub>(B/2)ℓ<sub>j</sub> (top joints only)</strong></p>
 <p style="text-align:center;"><strong>D<sub>j</sub> = D<sub>j,steel</sub> + D<sub>j,deck</sub>; &nbsp; F<sub>j</sub> = P<sub>j</sub> + D<sub>j</sub></strong></p>
 
-Here C(j) contains every physical steel member connected to joint j, including transverse members. The constants are g = 9.81 m/s², deck density ρ<sub>d</sub> = 500 kg/m³ and deck thickness t<sub>d</sub> = 0.050 m. Use N and m throughout these formulas (p in N/m²), then divide forces by 1,000 to obtain kN. Each steel member contributes half its weight to each endpoint. This preserves the resultant and moment of uniform member weight while neglecting local bending in the primary truss members.
+The set C(j) contains all physical steel members in the entire structure that are connected to joint j. The members in C(j) include those connected to joint j as well as transverse members. Constants are g = 9.81 m/s², deck density ρ<sub>d</sub> = 500 kg/m³ and deck thickness t<sub>d</sub> = 0.050 m. Use N and m in all the formulas (use p in N/m²) and then divide all the forces by 1,000 to get kN. Half of the weight of each steel member is attributed to each endpoint. The moment of uniform member weight is preserved by this method in addition to the resultant, while local bending in the primary truss members is neglected.
 
 **Example: diagonal M03 (T0–B1).** Its HSS 1-1/2×1-1/2×1/8 has nominal unit mass 3.27396 kg/m.
 
@@ -135,12 +143,12 @@ Here C(j) contains every physical steel member connected to joint j, including t
 
 | Connected member | Full mass (kg) |
 |---|---:|
-| M02 — top chord | 13.6167 |
-| M03 — diagonal | 11.8044 |
-| M13 — vertical | 6.5479 |
-| A01 — floor beam | 14.1376 |
-| A04 — cross-frame brace | 12.8379 |
-| A29 — plan brace | 16.3652 |
+| M02: top chord | 13.6167 |
+| M03: diagonal | 11.8044 |
+| M13: vertical | 6.5479 |
+| A01: floor beam | 14.1376 |
+| A04: cross-frame brace | 12.8379 |
+| A29: plan brace | 16.3652 |
 | Total (unrounded values) | 75.3098 |
 
 
@@ -155,7 +163,7 @@ The same calculation is repeated for all ten joints. The full material schedule 
 
 ![Whole-bridge combined-load FBD]({{ '/assets/images/truss-bridge/global-fbd.png' | relative_url }})
 
-*Equivalent whole-bridge station loads after load transfer, including pedestrian load and dead load.*
+*Equivalent entire-bridge station loads after load transfer, including pedestrian load and dead load.*
 
 ![Single-truss combined-load FBD]({{ '/assets/images/truss-bridge/planar-fbd.png' | relative_url }})
 
@@ -173,9 +181,9 @@ The same calculation is repeated for all ten joints. The full material schedule 
 | T2 | 6.000 | 3.7500 | 1.1943 | 4.9443 |
 | T3 | 9.000 | 3.7500 | 1.2522 | 5.0022 |
 | T4 | 12.000 | 1.8750 | 0.7373 | 2.6123 |
-| Sum | — | 15.0000 | 7.1305 | 22.1305 |
+| Sum | - | 15.0000 | 7.1305 | 22.1305 |
 
-For downward joint load magnitudes F<sub>j</sub> and station coordinates x<sub>j</sub>, equilibrium gives
+For downward joint load magnitudes F<sub>j</sub> and station coordinates x<sub>j</sub>, we have the following equations from static equilibrium: 
 
 <p style="text-align:center;"><strong>Σ F<sub>x</sub> = A<sub>x</sub> = 0</strong></p>
 <p style="text-align:center;"><strong>Σ F<sub>y</sub> = A<sub>y</sub> + B<sub>y</sub> − Σ F<sub>j</sub> = 0</strong></p>
@@ -188,7 +196,7 @@ Taking moments about B0 gives Bᵧ × 12 = Σ Fⱼxⱼ, where Fⱼ is the total 
 
 ## 5. Complete member-force analysis
 
-The axial forces are calculated from horizontal and vertical equilibrium at each joint (ΣFx = 0 and ΣFy = 0). A member connecting joints a and b contributes N(b − a)/L at joint a and the opposite force at b. Positive N denotes tension. The 20 equations for the 17 member forces and three support reactions form the system Qf = −p. A planar stiffness calculation provides a separate numerical check. The same stiffness method is used for the indeterminate X-braced alternatives.
+The axial forces are calculated from horizontal and vertical equilibrium at each joint (ΣFx = 0 and ΣFy = 0). A member connecting joints a and b contributes N(b − a)/L at joint a and the opposite force at b. Positive N denotes tension. The 20 equations for the 17 member forces and three support reactions form the system of (linear) equations Qf = −p. A planar stiffness calculation provides a separate numerical check. The same stiffness method is used for the indeterminate X-braced alternatives.
 
 For a longitudinal member i between joints j and k, its direction cosines measured from j are
 
@@ -197,7 +205,7 @@ For a longitudinal member i between joints j and k, its direction cosines measur
 <p style="text-align:center;"><strong>Σ<sub>i</sub> N<sub>i</sub>s<sub>ij</sub> + R<sub>jz</sub> − F<sub>j</sub> = 0</strong></p>
 <p style="text-align:center;"><strong>Qf = −p</strong></p>
 
-The sums run over the longitudinal members meeting the joint. The X-braced alternatives also require displacement compatibility. With B<sub>f</sub> the axial extension matrix restricted to free degrees of freedom, the stiffness formulation is
+The sums are over longitudinal members meeting the joint. Displacement compatibility is also required in the case of X-braced alternatives. With B<sub>f</sub>  the axial extension matrix restricted to free degrees of freedom, the stiffness formulation is thus given by The stiffness formulation is thus given by
 
 <p style="text-align:center;"><strong>K<sub>ff</sub> = B<sub>f</sub><sup>T</sup> diag(EA<sub>i</sub>/L<sub>i</sub>) B<sub>f</sub></strong></p>
 <p style="text-align:center;"><strong>K<sub>ff</sub>u<sub>f</sub> = p<sub>f</sub>; &nbsp; N = diag(EA<sub>i</sub>/L<sub>i</sub>) B<sub>f</sub>u<sub>f</sub></strong></p>
@@ -206,7 +214,7 @@ For the final Pratt truss, equilibrium alone determines the member forces.
 
 ![Joint free-body diagrams at B0 and T0]({{ '/assets/images/truss-bridge/joint-fbd.png' | relative_url }})
 
-*Free-body diagrams for joints B0 and T0.*
+*FBDs for joints B0 (left) and T0 (right); forces in kN.*
 
 **Joint B0**
 
@@ -240,27 +248,27 @@ For the final Pratt truss, equilibrium alone determines the member forces.
 
 ![Axial force distribution]({{ '/assets/images/truss-bridge/member-forces.png' | relative_url }})
 
-*Member forces under pedestrian load and self-weight; positive values denote tension.*
+*Member forces (in kN) under pedestrian load and self-weight; positive values (colored in blue) denote tension; negative values (colored in red) denote compression; zero forces are colored in grey.*
 
 | ID | End joints | L (m) | HSS (in) | N (kN) | Stress (MPa) | FS | Mass (kg) |
 |---|---|---|---|---|---|---|---|
-| M01 | B0–B1 | 3.000 | HSS 1-1/2×1-1/2×1/8 | +0.000 | +0.00 | — (zero force) | 9.822 |
-| M02 | T0–T1 | 3.000 | HSS 2×2×1/8 | -12.277 | -22.65 | 3.169 | 13.617 |
-| M03 | T0–B1 | 3.606 | HSS 1-1/2×1-1/2×1/8 | +14.756 | +37.62 | 9.171 | 11.804 |
-| M04 | B1–B2 | 3.000 | HSS 1-1/2×1-1/2×1/8 | +12.277 | +31.30 | 11.023 | 9.822 |
-| M05 | T1–T2 | 3.000 | HSS 2×2×1/8 | -16.370 | -30.21 | 2.377 | 13.617 |
-| M06 | T1–B2 | 3.606 | HSS 1-1/2×1-1/2×1/8 | +4.919 | +12.54 | 27.514 | 11.804 |
-| M07 | B2–B3 | 3.000 | HSS 1-1/2×1-1/2×1/8 | +12.277 | +31.30 | 11.023 | 9.822 |
-| M08 | T2–T3 | 3.000 | HSS 2×2×1/8 | -16.370 | -30.21 | 2.377 | 13.617 |
-| M09 | B2–T3 | 3.606 | HSS 1-1/2×1-1/2×1/8 | +4.919 | +12.54 | 27.514 | 11.804 |
-| M10 | B3–B4 | 3.000 | HSS 1-1/2×1-1/2×1/8 | +0.000 | +0.00 | — (zero force) | 9.822 |
-| M11 | T3–T4 | 3.000 | HSS 2×2×1/8 | -12.277 | -22.65 | 3.169 | 13.617 |
-| M12 | B3–T4 | 3.606 | HSS 1-1/2×1-1/2×1/8 | +14.756 | +37.62 | 9.171 | 11.804 |
-| M13 | B0–T0 | 2.000 | HSS 1-1/2×1-1/2×1/8 | -10.797 | -27.53 | 3.137 | 6.548 |
-| M14 | B1–T1 | 2.000 | HSS 1-1/2×1-1/2×1/8 | -7.731 | -19.71 | 4.381 | 6.548 |
-| M15 | B2–T2 | 2.000 | HSS 1-1/2×1-1/2×1/8 | -4.944 | -12.60 | 6.849 | 6.548 |
-| M16 | B3–T3 | 2.000 | HSS 1-1/2×1-1/2×1/8 | -7.731 | -19.71 | 4.381 | 6.548 |
-| M17 | B4–T4 | 2.000 | HSS 1-1/2×1-1/2×1/8 | -10.797 | -27.53 | 3.137 | 6.548 |
+| M01 | B0–B1 | 3.000 | 1-1/2×1-1/2×1/8 | +0.000 | +0.00 | — (zero force) | 9.822 |
+| M02 | T0–T1 | 3.000 | 2×2×1/8 | -12.277 | -22.65 | 3.169 | 13.617 |
+| M03 | T0–B1 | 3.606 | 1-1/2×1-1/2×1/8 | +14.756 | +37.62 | 9.171 | 11.804 |
+| M04 | B1–B2 | 3.000 | 1-1/2×1-1/2×1/8 | +12.277 | +31.30 | 11.023 | 9.822 |
+| M05 | T1–T2 | 3.000 | 2×2×1/8 | -16.370 | -30.21 | 2.377 | 13.617 |
+| M06 | T1–B2 | 3.606 | 1-1/2×1-1/2×1/8 | +4.919 | +12.54 | 27.514 | 11.804 |
+| M07 | B2–B3 | 3.000 | 1-1/2×1-1/2×1/8 | +12.277 | +31.30 | 11.023 | 9.822 |
+| M08 | T2–T3 | 3.000 | 2×2×1/8 | -16.370 | -30.21 | 2.377 | 13.617 |
+| M09 | B2–T3 | 3.606 | 1-1/2×1-1/2×1/8 | +4.919 | +12.54 | 27.514 | 11.804 |
+| M10 | B3–B4 | 3.000 | 1-1/2×1-1/2×1/8 | +0.000 | +0.00 | — (zero force) | 9.822 |
+| M11 | T3–T4 | 3.000 | 2×2×1/8 | -12.277 | -22.65 | 3.169 | 13.617 |
+| M12 | B3–T4 | 3.606 | 1-1/2×1-1/2×1/8 | +14.756 | +37.62 | 9.171 | 11.804 |
+| M13 | B0–T0 | 2.000 | 1-1/2×1-1/2×1/8 | -10.797 | -27.53 | 3.137 | 6.548 |
+| M14 | B1–T1 | 2.000 | 1-1/2×1-1/2×1/8 | -7.731 | -19.71 | 4.381 | 6.548 |
+| M15 | B2–T2 | 2.000 | 1-1/2×1-1/2×1/8 | -4.944 | -12.60 | 6.849 | 6.548 |
+| M16 | B3–T3 | 2.000 | 1-1/2×1-1/2×1/8 | -7.731 | -19.71 | 4.381 | 6.548 |
+| M17 | B4–T4 | 2.000 | 1-1/2×1-1/2×1/8 | -10.797 | -27.53 | 3.137 | 6.548 |
 
 The two outer diagonals carry the largest tensile force, 14.756 kN. The two central top-chord members carry the largest compression, 16.370 kN. Members M01 and M10 have zero axial force in this particular load case but remain part of the structure. The maximum computed joint-equilibrium residual is 1.82 × 10⁻¹² N. The other longitudinal truss has identical forces. Full results: [member table]({{ '/assets/files/truss-bridge/members.csv' | relative_url }}) and [node table]({{ '/assets/files/truss-bridge/nodes.csv' | relative_url }}).
 
@@ -367,7 +375,7 @@ The interior beam gives 4.302 mm. The deck strip has w<sub>d</sub> = 1.49525 kN/
 
 ## 8. Total structural mass calculation
 
-For member group k, q<sub>k</sub> is the quantity in the whole bridge, λ<sub>k</sub> the nominal HSS unit mass and L<sub>k</sub> the centerline length.
+For member group k, q<sub>k</sub> is the quantity in the entire bridge, λ<sub>k</sub> the nominal HSS unit mass and L<sub>k</sub> the centerline length.
 
 <p style="text-align:center;"><strong>M<sub>steel</sub> = Σ<sub>k</sub> q<sub>k</sub>λ<sub>k</sub>L<sub>k</sub></strong></p>
 <p style="text-align:center;"><strong>M<sub>deck</sub> = ρ<sub>d</sub>LBt<sub>d</sub></strong></p>
@@ -375,7 +383,7 @@ For member group k, q<sub>k</sub> is the quantity in the whole bridge, λ<sub>k<
 
 
 
-The bridge mass is calculated from the nominal mass per metre, length and quantity of each selected HSS. The schedule includes both longitudinal trusses, the floor beams, bottom ties and transverse bracing. The bracing is included in the dead load, but its lateral strength is outside the planar calculation.
+The bridge mass is calculated from the nominal mass per meter, length and quantity of each selected HSS. The schedule includes both longitudinal trusses, the floor beams, bottom ties and transverse bracing. The bracing is included in the dead load, but its lateral strength is outside the planar calculation.
 
 | Member group | Standard HSS (in) | Width × depth × wall (mm) | Qty | Length (m) | λ (kg/m) | Mass (kg) | A (mm²) | Imin (mm⁴) |
 |---|---|---|---|---|---|---|---|---|
