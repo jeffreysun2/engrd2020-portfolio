@@ -11,7 +11,8 @@ title                    : Jeffrey Sun
 name                     : Jeffrey Sun
 # One line about you. It appears under your name on the home page, and it is
 # what search engines and messaging apps show when someone shares your link.
-description              : "Mechanical engineering student at Cornell. [What you like working on.]"
+description              : "computer science + bioengineering student at Cornell. Working on quantitative modeling, sensitivity analysis, and optimization; interested in applying computational methods to biological science and engineering, 
+and animal wellnesses."
 
 # Theme and Style
 theme: jekyll-theme-minimal
