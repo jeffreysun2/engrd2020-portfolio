@@ -1,0 +1,37 @@
+ID,joint1,joint2,group,length_m,HSS_designation,kg_per_m,mass_kg,scope
+A01,LT0,RT0,floor beam,2.0,HSS 4×2×1/8,7.06877873195538,14.13755746391076,beam bending/shear checked
+A02,LB0,RB0,bottom tie,2.0,HSS 2×2×1/8,4.538900027887139,9.077800055774278,mass only; lateral force not evaluated
+A03,LB0,RT0,cross brace,2.8284271247461903,HSS 2×2×1/8,4.538900027887139,12.837947955387223,mass only; lateral force not evaluated
+A04,LT0,RB0,cross brace,2.8284271247461903,HSS 2×2×1/8,4.538900027887139,12.837947955387223,mass only; lateral force not evaluated
+A05,LT1,RT1,floor beam,2.0,HSS 4×2×1/8,7.06877873195538,14.13755746391076,beam bending/shear checked
+A06,LB1,RB1,bottom tie,2.0,HSS 2×2×1/8,4.538900027887139,9.077800055774278,mass only; lateral force not evaluated
+A07,LB1,RT1,cross brace,2.8284271247461903,HSS 2×2×1/8,4.538900027887139,12.837947955387223,mass only; lateral force not evaluated
+A08,LT1,RB1,cross brace,2.8284271247461903,HSS 2×2×1/8,4.538900027887139,12.837947955387223,mass only; lateral force not evaluated
+A09,LT2,RT2,floor beam,2.0,HSS 4×2×1/8,7.06877873195538,14.13755746391076,beam bending/shear checked
+A10,LB2,RB2,bottom tie,2.0,HSS 2×2×1/8,4.538900027887139,9.077800055774278,mass only; lateral force not evaluated
+A11,LB2,RT2,cross brace,2.8284271247461903,HSS 2×2×1/8,4.538900027887139,12.837947955387223,mass only; lateral force not evaluated
+A12,LT2,RB2,cross brace,2.8284271247461903,HSS 2×2×1/8,4.538900027887139,12.837947955387223,mass only; lateral force not evaluated
+A13,LT3,RT3,floor beam,2.0,HSS 4×2×1/8,7.06877873195538,14.13755746391076,beam bending/shear checked
+A14,LB3,RB3,bottom tie,2.0,HSS 2×2×1/8,4.538900027887139,9.077800055774278,mass only; lateral force not evaluated
+A15,LB3,RT3,cross brace,2.8284271247461903,HSS 2×2×1/8,4.538900027887139,12.837947955387223,mass only; lateral force not evaluated
+A16,LT3,RB3,cross brace,2.8284271247461903,HSS 2×2×1/8,4.538900027887139,12.837947955387223,mass only; lateral force not evaluated
+A17,LT4,RT4,floor beam,2.0,HSS 4×2×1/8,7.06877873195538,14.13755746391076,beam bending/shear checked
+A18,LB4,RB4,bottom tie,2.0,HSS 2×2×1/8,4.538900027887139,9.077800055774278,mass only; lateral force not evaluated
+A19,LB4,RT4,cross brace,2.8284271247461903,HSS 2×2×1/8,4.538900027887139,12.837947955387223,mass only; lateral force not evaluated
+A20,LT4,RB4,cross brace,2.8284271247461903,HSS 2×2×1/8,4.538900027887139,12.837947955387223,mass only; lateral force not evaluated
+A21,LB0,RB1,plan brace,3.605551275463989,HSS 2×2×1/8,4.538900027887139,16.36523678475201,mass only; lateral force not evaluated
+A22,RB0,LB1,plan brace,3.605551275463989,HSS 2×2×1/8,4.538900027887139,16.36523678475201,mass only; lateral force not evaluated
+A23,LB1,RB2,plan brace,3.605551275463989,HSS 2×2×1/8,4.538900027887139,16.36523678475201,mass only; lateral force not evaluated
+A24,RB1,LB2,plan brace,3.605551275463989,HSS 2×2×1/8,4.538900027887139,16.36523678475201,mass only; lateral force not evaluated
+A25,LB2,RB3,plan brace,3.605551275463989,HSS 2×2×1/8,4.538900027887139,16.36523678475201,mass only; lateral force not evaluated
+A26,RB2,LB3,plan brace,3.605551275463989,HSS 2×2×1/8,4.538900027887139,16.36523678475201,mass only; lateral force not evaluated
+A27,LB3,RB4,plan brace,3.605551275463989,HSS 2×2×1/8,4.538900027887139,16.36523678475201,mass only; lateral force not evaluated
+A28,RB3,LB4,plan brace,3.605551275463989,HSS 2×2×1/8,4.538900027887139,16.36523678475201,mass only; lateral force not evaluated
+A29,LT0,RT1,plan brace,3.605551275463989,HSS 2×2×1/8,4.538900027887139,16.36523678475201,mass only; lateral force not evaluated
+A30,RT0,LT1,plan brace,3.605551275463989,HSS 2×2×1/8,4.538900027887139,16.36523678475201,mass only; lateral force not evaluated
+A31,LT1,RT2,plan brace,3.605551275463989,HSS 2×2×1/8,4.538900027887139,16.36523678475201,mass only; lateral force not evaluated
+A32,RT1,LT2,plan brace,3.605551275463989,HSS 2×2×1/8,4.538900027887139,16.36523678475201,mass only; lateral force not evaluated
+A33,LT2,RT3,plan brace,3.605551275463989,HSS 2×2×1/8,4.538900027887139,16.36523678475201,mass only; lateral force not evaluated
+A34,RT2,LT3,plan brace,3.605551275463989,HSS 2×2×1/8,4.538900027887139,16.36523678475201,mass only; lateral force not evaluated
+A35,LT3,RT4,plan brace,3.605551275463989,HSS 2×2×1/8,4.538900027887139,16.36523678475201,mass only; lateral force not evaluated
+A36,RT3,LT4,plan brace,3.605551275463989,HSS 2×2×1/8,4.538900027887139,16.36523678475201,mass only; lateral force not evaluated
