@@ -44,12 +44,12 @@ In the search, the combined deflection estimate is more restrictive than the tru
 
 ![Pratt, Howe and X-braced concepts]({{ '/assets/images/truss-bridge/initial-sketches.png' | relative_url }})
 
-*Three initial truss layouts. The crossing diagonals have no joint at their intersection. [All sketches and drawings were created using Microsoft PowerPoint unless otherwise noted. Original PowerPoint file including all these drawings is available upon request.]*
+*Three initial truss layouts. The crossing diagonals have no joint at their intersection. [All sketches and drawings were created using Microsoft PowerPoint unless otherwise noted. The original PowerPoint file is linked in the **Files** section at the end of this report.]*
 
 Three layouts were considered. For the given gravity load, the Pratt diagonals are almost entirely in tension while the Howe diagonals are almost entirely in compression. Long compression members are prone to buckling before the yielding of the steel. Stiffening is augmented, though at the cost of added weight, by the addition of an X-bracing layout, which adds a second diagonal to each panel. When both diagonals are active, and thus the truss is statically indeterminate. The member forces must be determined by compatibility in addition to equilibrium. The same section library as well as deck assumptions were used for comparison between all three layouts. The deck of the bridge passes over the trusses.    In this case, the deck sits above the trusses, assuming adequate clearance underneath the bridge.
 
 
-For n panels, there are j = 2(n + 1) joints. The number of members $m$ in Pratt and Howe layouts is $m = 4n+1$, and in the X-braced layout $m = 5n+1$ if no joint is present in the crossing of diagonals. With r = 3 support reactions, determinacy count is
+For n panels, there are j = 2(n + 1) joints. The number of members m in Pratt and Howe layouts is m = 4n+1, and in the X-braced layout m = 5n+1 if no joint is present in the crossing of diagonals. With r = 3 support reactions, determinacy count is
 
 <p style="text-align:center;"><strong>d = m + r − 2j</strong></p>
 <p style="text-align:center;"><strong>d<sub>Pratt/Howe</sub> = 0; &nbsp; d<sub>X</sub> = n</strong></p>
@@ -473,6 +473,6 @@ The results are applicable in the case of symmetric gravitational load. Work wou
 - [AISC compression design example E.9](https://www.shitaoshi.web.illinois.edu/resources/aisc-de/E.09-rect-hss-compression.html) — compression equations and wall slenderness screen.
 - [Structural Design Essentials: timber material characteristics](https://teachbooks.io/Structural_Design_Essentials/main/basics/timber/material_characteristics_timber.html) — reference C24 properties; density is a separate assumed input.
 
-Files: [analysis script]({{ '/assets/files/truss-bridge/analysis.py' | relative_url }}), [section catalog with published nominal weights and design properties]({{ '/assets/files/truss-bridge/hss-catalog.csv' | relative_url }}), [bill of materials]({{ '/assets/files/truss-bridge/bill-of-materials.csv' | relative_url }}), [floor beam checks]({{ '/assets/files/truss-bridge/floor-beams.csv' | relative_url }}), [full comparison data]({{ '/assets/files/truss-bridge/iterations.csv' | relative_url }}).
+Files: [analysis script]({{ '/assets/files/truss-bridge/analysis.py' | relative_url }}), [section catalog with published nominal weights and design properties]({{ '/assets/files/truss-bridge/hss-catalog.csv' | relative_url }}), [bill of materials]({{ '/assets/files/truss-bridge/bill-of-materials.csv' | relative_url }}), [floor beam checks]({{ '/assets/files/truss-bridge/floor-beams.csv' | relative_url }}), [full comparison data]({{ '/assets/files/truss-bridge/iterations.csv' | relative_url }}), [PowerPoint source file for all drawings]({{ '/assets/images/truss-bridge/engrd2020-figures.pptx' | relative_url }}).
 
 
